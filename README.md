@@ -4520,12 +4520,9 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `بيندولوم_يستيرداي` | `pendulum.yesterday` | دالة |
 | `بيندولوم_يوم_من_ويك` | `pendulum.Date.day_of_week` | دالة |
 | `بيندولوم_يوم_من_يير` | `pendulum.Date.day_of_year` | دالة |
-| `بيوي_CTE` | `peewee.CTE` | دالة |
 | `بيوي_CTE_أنين` | `peewee.CTE.union` | دالة |
 | `بيوي_CTE_أنين_كل` | `peewee.CTE.union_all` | دالة |
 | `بيوي_CTE_اختر_من` | `peewee.CTE.select_from` | دالة |
-| `بيوي_DQ` | `peewee.DQ` | دالة |
-| `بيوي_DQ_كلون` | `peewee.DQ.clone` | دالة |
 | `بيوي_IP_حقل` | `peewee.IPField` | دالة |
 | `بيوي_IP_حقل_بايثون_قيمة` | `peewee.IPField.python_value` | دالة |
 | `بيوي_IP_حقل_دب_قيمة` | `peewee.IPField.db_value` | دالة |
@@ -4548,7 +4545,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `بيوي_أدرج_على_كونفليكت` | `peewee.Insert.on_conflict` | دالة |
 | `بيوي_أدرج_ماني` | `peewee.Model.insert_many` | دالة |
 | `بيوي_أدرج_من` | `peewee.Model.insert_from` | دالة |
-| `بيوي_أدرج_وهير` | `peewee.Insert.where` | دالة |
 | `بيوي_أرديرينج` | `peewee.Ordering` | دالة |
 | `بيوي_أرديرينج_كولات` | `peewee.Ordering.collate` | دالة |
 | `بيوي_أروهير` | `peewee.Query.orwhere` | دالة |
@@ -4717,7 +4713,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `بيوي_اختر_مجموعة_حسب` | `peewee.Select.group_by` | دالة |
 | `بيوي_اختر_من` | `peewee.Select.from_` | دالة |
 | `بيوي_اختر_نافذة` | `peewee.Select.window` | دالة |
-| `بيوي_استثناء_غلاف` | `peewee.ExceptionWrapper` | دالة |
 | `بيوي_استعلام_2` | `peewee.Query` | دالة |
 | `بيوي_استعلام_إلى_نص` | `peewee.query_to_string` | دالة |
 | `بيوي_استعلام_ترتيب_حسب` | `peewee.Query.order_by` | دالة |
@@ -4753,7 +4748,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `بيوي_باكريف_مُنفِذ` | `peewee.BackrefAccessor` | دالة |
 | `بيوي_باكريف_مُنفِذ_صنف` | `peewee.ForeignKeyField.backref_accessor_class` | دالة |
 | `بيوي_براجما` | `peewee.SqliteDatabase.pragma` | دالة |
-| `بيوي_بروجرامينج_خطأ` | `peewee.ProgrammingError` | دالة |
 | `بيوي_بريسيدينج` | `peewee.Window.preceding` | دالة |
 | `بيوي_بريسيرف` | `peewee.OnConflict.preserve` | دالة |
 | `بيوي_بريفيتتش_2` | `peewee.prefetch` | دالة |
@@ -4828,7 +4822,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `بيوي_بولك_أنشئ` | `peewee.Model.bulk_create` | دالة |
 | `بيوي_بولك_حدّث` | `peewee.Model.bulk_update` | دالة |
 | `بيوي_بيانات_إصدار` | `peewee.SqliteDatabase.data_version` | دالة |
-| `بيوي_بيانات_خطأ` | `peewee.DataError` | دالة |
 | `بيوي_بيانات_وصفية` | `peewee.Metadata` | دالة |
 | `بيوي_بيانات_وصفية_إنتيتي` | `peewee.Metadata.entity` | دالة |
 | `بيوي_بيانات_وصفية_احصل_بريماري_مفاتيح` | `peewee.Metadata.get_primary_keys` | دالة |
@@ -4848,7 +4841,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `بيوي_بين_أو` | `peewee.ColumnBase.bin_or` | دالة |
 | `بيوي_بين_و` | `peewee.ColumnBase.bin_and` | دالة |
 | `بيوي_بيند_إلى_2` | `peewee.BindTo` | دالة |
-| `بيوي_بيوي_استثناء` | `peewee.PeeweeException` | دالة |
 | `بيوي_تاريخ_حقل` | `peewee.DateField` | دالة |
 | `بيوي_تاريخ_حقل_إلى_تيميستامب` | `peewee.DateField.to_timestamp` | دالة |
 | `بيوي_تاريخ_حقل_ترونكات` | `peewee.DateField.truncate` | دالة |
@@ -4978,7 +4970,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `بيوي_حقل_مُنفِذ` | `peewee.FieldAccessor` | دالة |
 | `بيوي_حقل_مُنفِذ_صنف` | `peewee.Field.accessor_class` | دالة |
 | `بيوي_حلّل` | `peewee.Context.parse` | دالة |
-| `بيوي_حمّل` | `peewee.Load` | دالة |
 | `بيوي_حمّل_امتداد` | `peewee.SqliteDatabase.load_extension` | دالة |
 | `بيوي_حوّل_تاريخ` | `peewee.convert_date` | دالة |
 | `بيوي_حوّل_تيميستامب` | `peewee.convert_timestamp` | دالة |
@@ -5005,7 +4996,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `بيوي_ديسيمال_حقل_دب_قيمة` | `peewee.DecimalField.db_value` | دالة |
 | `بيوي_ديفيريد_ثراوغ_نموذج` | `peewee.DeferredThroughModel` | دالة |
 | `بيوي_ديفيريد_ثراوغ_نموذج_عيّن_نموذج` | `peewee.DeferredThroughModel.set_model` | دالة |
-| `بيوي_ديفيريد_فوريجن_مفتاح` | `peewee.DeferredForeignKey` | دالة |
 | `بيوي_ديفيريد_فوريجن_مفتاح_عيّن_نموذج` | `peewee.DeferredForeignKey.set_model` | دالة |
 | `بيوي_ديكتس` | `peewee.BaseQuery.dicts` | دالة |
 | `بيوي_ذاكرة_مؤقتة_حجم` | `peewee.SqliteDatabase.cache_size` | دالة |
@@ -5019,7 +5009,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `بيوي_ريسولف` | `peewee.DeferredForeignKey.resolve` | دالة |
 | `بيوي_ساف_بايثون_قيمة` | `peewee.safe_python_value` | دالة |
 | `بيوي_ساف_حقل_أسماء` | `peewee.CompositeKey.safe_field_names` | دالة |
-| `بيوي_ستار` | `peewee.Star` | دالة |
 | `بيوي_سكالارس` | `peewee.SelectBase.scalars` | دالة |
 | `بيوي_سكوب_طبيعي` | `peewee.Context.scope_normal` | دالة |
 | `بيوي_سكوب_عمود` | `peewee.Context.scope_column` | دالة |
@@ -5098,8 +5087,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `بيوي_فلاج` | `peewee.BitField.flag` | دالة |
 | `بيوي_فهرس_2` | `peewee.Index` | دالة |
 | `بيوي_فهرس_بيانات_وصفية` | `peewee.IndexMetadata` | دالة |
-| `بيوي_فهرس_ساف` | `peewee.Index.safe` | دالة |
-| `بيوي_فهرس_وهير` | `peewee.Index.where` | دالة |
 | `بيوي_فوريجن_مفاتيح` | `peewee.SqliteDatabase.foreign_keys` | دالة |
 | `بيوي_فوريجن_مفتاح_بيانات_وصفية` | `peewee.ForeignKeyMetadata` | دالة |
 | `بيوي_فوريجن_مفتاح_حقل` | `peewee.ForeignKeyField` | دالة |
@@ -5166,11 +5153,8 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `بيوي_قاموس_مؤشر_غلاف_إنيتيليز` | `peewee.DictCursorWrapper.initialize` | دالة |
 | `بيوي_قاموس_مؤشر_غلاف_عملية_صف` | `peewee.DictCursorWrapper.process_row` | دالة |
 | `بيوي_قياسي` | `peewee.SelectBase.scalar` | دالة |
-| `بيوي_قيسك` | `peewee.qesc` | دالة |
-| `بيوي_قيم_قائمة` | `peewee.ValuesList` | دالة |
 | `بيوي_قيم_قائمة_أعمدة` | `peewee.ValuesList.columns` | دالة |
 | `بيوي_قيمة_2` | `peewee.Value` | دالة |
-| `بيوي_قيمة_ليتيرالس` | `peewee.ValueLiterals` | دالة |
 | `بيوي_ك_جديد` | `peewee.Context.as_new` | دالة |
 | `بيوي_ك_روس` | `peewee.Window.as_rows` | دالة |
 | `بيوي_ك_روكاونت` | `peewee.Insert.as_rowcount` | دالة |
@@ -5181,10 +5165,8 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `بيوي_ك_نطاق` | `peewee.Window.as_range` | دالة |
 | `بيوي_ك_هل` | `peewee.AsIs` | دالة |
 | `بيوي_كائنات` | `peewee.BaseQuery.objects` | دالة |
-| `بيوي_كاس` | `peewee.Case` | دالة |
 | `بيوي_كاست_2` | `peewee.Cast` | دالة |
 | `بيوي_كت` | `peewee.Source.cte` | دالة |
-| `بيوي_كلاسميثود_فقط` | `peewee.classmethod_only` | دالة |
 | `بيوي_كواليفي_أسماء` | `peewee.qualify_names` | دالة |
 | `بيوي_كواليفيد_أسماء` | `peewee.QualifiedNames` | دالة |
 | `بيوي_كورس` | `peewee.Node.coerce` | دالة |
@@ -5282,7 +5264,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `بيوي_منطقي_حقل` | `peewee.BooleanField` | دالة |
 | `بيوي_منطقي_حقل_كيّف` | `peewee.BooleanField.adapt` | دالة |
 | `بيوي_ميتا_حقل` | `peewee.MetaField` | دالة |
-| `بيوي_ميرج_قاموس` | `peewee.merge_dict` | دالة |
 | `بيوي_نافذة_2` | `peewee.Window` | دالة |
 | `بيوي_نافذة_اسم_مستعار` | `peewee.WindowAlias` | دالة |
 | `بيوي_نافذة_اسم_مستعار_2` | `peewee.Window.alias` | دالة |
@@ -5350,7 +5331,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `بيوي_نوب` | `peewee.Model.noop` | دالة |
 | `بيوي_نوب_نموذج_اختر` | `peewee.NoopModelSelect` | دالة |
 | `بيوي_نولس_ديستينكت` | `peewee.Index.nulls_distinct` | دالة |
-| `بيوي_نيجاتيد` | `peewee.Negated` | دالة |
 | `بيوي_نيكست` | `peewee.ResultIterator.next` | دالة |
 | `بيوي_هافينج` | `peewee.Select.having` | دالة |
 | `بيوي_هل_ديرتي` | `peewee.Model.is_dirty` | دالة |
@@ -6456,7 +6436,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `ريتش_بريتي` | `rich.diagnose.Pretty` | دالة |
 | `ريتش_بريتي_إنستال` | `rich.pretty.install` | دالة |
 | `ريتش_بريتي_ريبر` | `rich.pretty.pretty_repr` | دالة |
-| `ريتش_برينت` | `rich.pretty.pprint` | دالة |
 | `ريتش_بسّط` | `rich.align.Segment.simplify` | دالة |
 | `ريتش_بلانك_انسخ` | `rich.ansi.Text.blank_copy` | دالة |
 | `ريتش_بلاين` | `rich.ansi.Text.plain` | دالة |
@@ -6491,7 +6470,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `ريتش_تراسيباك` | `rich.traceback.Traceback` | دالة |
 | `ريتش_تراسيباك_إطار` | `rich.traceback.Frame` | دالة |
 | `ريتش_تراسيباك_إنستال` | `rich.traceback.install` | دالة |
-| `ريتش_تراسيباك_ستاك` | `rich.traceback.Stack` | دالة |
 | `ريتش_ترافيرس` | `rich.pretty.traverse` | دالة |
 | `ريتش_ترانسبارينت_باكجراوند` | `rich.ansi.Style.transparent_background` | دالة |
 | `ريتش_ترانسفير_سبيد_عمود` | `rich.progress.TransferSpeedColumn` | دالة |
@@ -6601,7 +6579,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `ريتش_ريسيت_هيغت` | `rich.bar.ConsoleOptions.reset_height` | دالة |
 | `ريتش_ريغت` | `rich.align.Align.right` | دالة |
 | `ريتش_ريفريش_سكرين` | `rich.layout.Layout.refresh_screen` | دالة |
-| `ريتش_ريكونفيجور` | `rich.reconfigure` | دالة |
 | `ريتش_ريماينينج` | `rich.progress.Task.remaining` | دالة |
 | `ريتش_رينديرابل_عمود` | `rich.progress.RenderableColumn` | دالة |
 | `ريتش_رينديرابل_عمود_صيّر` | `rich.progress.RenderableColumn.render` | دالة |
@@ -6634,7 +6611,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `ريتش_ستاتوس_ابدأ` | `rich.status.Status.start` | دالة |
 | `ريتش_ستاتوس_حدّث` | `rich.status.Status.update` | دالة |
 | `ريتش_ستاتوس_رينديرابل` | `rich.status.Status.renderable` | دالة |
-| `ريتش_ستاتوس_ستاتوس` | `rich.status.Status` | دالة |
 | `ريتش_ستاتوس_ستوب` | `rich.status.Status.stop` | دالة |
 | `ريتش_ستاتوس_طرفية` | `rich.status.Status.console` | دالة |
 | `ريتش_ستارتيد` | `rich.progress.Task.started` | دالة |
@@ -11153,7 +11129,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `مارشمالو_فاليداتيس_مخطط_بنيوي_2` | `marshmallow.validates_schema` | دالة |
 | `مارشمالو_فاليداتين_خطأ` | `marshmallow.ValidationError` | دالة |
 | `مارشمالو_فيلدس_إمايل` | `marshmallow.fields.Email` | دالة |
-| `مارشمالو_فيلدس_بلوك` | `marshmallow.fields.Pluck` | دالة |
 | `مارشمالو_فيلدس_رابط` | `marshmallow.fields.URL` | دالة |
 | `مارشمالو_قائمة` | `marshmallow.fields.List` | دالة |
 | `مارشمالو_قاموس` | `marshmallow.fields.Dict` | دالة |
@@ -11376,7 +11351,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `ماكو_ذاكرة_مؤقتة_تنفيذ_احصل_أو_أنشئ` | `mako.cache.CacheImpl.get_or_create` | دالة |
 | `ماكو_ذاكرة_مؤقتة_تنفيذ_عيّن` | `mako.cache.CacheImpl.set` | دالة |
 | `ماكو_ذاكرة_مؤقتة_دير` | `mako.cmd.Template.cache_dir` | دالة |
-| `ماكو_ذاكرة_مؤقتة_ذاكرة_مؤقتة` | `mako.cache.Cache` | دالة |
 | `ماكو_ذاكرة_مؤقتة_رابط` | `mako.cmd.Template.cache_url` | دالة |
 | `ماكو_ذاكرة_مؤقتة_عيّن` | `mako.cache.Cache.set` | دالة |
 | `ماكو_ذاكرة_مؤقتة_نوع` | `mako.cmd.Template.cache_type` | دالة |
