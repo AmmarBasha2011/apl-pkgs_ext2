@@ -10347,7 +10347,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `كريبتوجرافي_إليبتيك_منحنى_توقيع_ألجوريثم_ألجوريثم` | `cryptography.hazmat.primitives.asymmetric.ec.EllipticCurveSignatureAlgorithm.algorithm` | دالة |
 | `كريبتوجرافي_إنسيفير_فقط` | `cryptography.x509.KeyUsage.encipher_only` | دالة |
 | `كريبتوجرافي_إنك_طول` | `cryptography.hazmat.primitives.hpke.KEM.enc_length` | دالة |
-| `كريبتوجرافي_إنكريبتور` | `cryptography.fernet.Cipher.encryptor` | دالة |
 | `كريبتوجرافي_إنكريبتين_بنّاء` | `cryptography.hazmat.primitives.serialization.PrivateFormat.encryption_builder` | دالة |
 | `كريبتوجرافي_إنهيبيت_بوليسي_تعيين` | `cryptography.x509.PolicyConstraints.inhibit_policy_mapping` | دالة |
 | `كريبتوجرافي_احصل_منحنى_لأجل_أيد` | `cryptography.hazmat.primitives.asymmetric.ec.get_curve_for_oid` | دالة |
@@ -10422,7 +10421,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `كريبتوجرافي_ديجيتال_توقيع` | `cryptography.x509.KeyUsage.digital_signature` | دالة |
 | `كريبتوجرافي_ديريف_خاص_مفتاح` | `cryptography.hazmat.primitives.asymmetric.ec.derive_private_key` | دالة |
 | `كريبتوجرافي_ديسيفير_فقط` | `cryptography.x509.KeyUsage.decipher_only` | دالة |
-| `كريبتوجرافي_ديكريبتور` | `cryptography.fernet.Cipher.decryptor` | دالة |
 | `كريبتوجرافي_رفك_4514_سمة_اسم` | `cryptography.x509.NameAttribute.rfc4514_attribute_name` | دالة |
 | `كريبتوجرافي_رفك_4514_نص` | `cryptography.x509.NameAttribute.rfc4514_string` | دالة |
 | `كريبتوجرافي_ريفوكيد_سيرتيفيكات_بنّاء_ريفوكاتين_تاريخ` | `cryptography.x509.RevokedCertificateBuilder.revocation_date` | دالة |
@@ -10594,7 +10592,6 @@ pip install pillow agent-client-protocol alembic anyio arrow attrs babel beautif
 | `كومبو_بريبار_بيند` | `kombu.transport.virtual.exchange.ExchangeType.prepare_bind` | دالة |
 | `كومبو_بوبليش` | `kombu.transport.SQS.SnsFanout.publish` | دالة |
 | `كومبو_بوتريكويست` | `kombu.asynchronous.aws.connection.AsyncHTTPSConnection.putrequest` | دالة |
-| `كومبو_بوتو_نواة_خطأ` | `kombu.asynchronous.aws.ext.BotoCoreError` | دالة |
 | `كومبو_بوثيدير` | `kombu.asynchronous.aws.connection.AsyncHTTPSConnection.putheader` | دالة |
 | `كومبو_ترويسة_محلل` | `kombu.asynchronous.http.base.header_parser` | دالة |
 | `كومبو_تشانج_رسالة_فيسيبيليتي` | `kombu.asynchronous.aws.AsyncSQSConnection.change_message_visibility` | دالة |
